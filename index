@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soundtrack of 2026</title>
+<meta name="claude:search" content="A team mixtape page collecting 22 songs and the stories behind them, plus a few song dedications. Styled like a cassette tape with a two-sided tracklist, song cards with play links, and a dedications section. Includes a button to play the full playlist on YouTube. Also known as a team playlist, year-end mixtape, or holiday music roundup.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffaf4,#15110f);--ink:light-dark(#1a1412,#f6efe8);--soft:light-dark(#6b5d55,#bfb1a6);--hot:#f2542d;--blue:light-dark(#2346ff,#8ea0ff);--card:light-dark(#fff,#211b18);--line:light-dark(#ecdfd2,#3a302a);--pink:#ff8fb1}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--hot);color:#1a1412}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6.5vw,76px);color:#1a1412}
+.hero p{font-size:18px;max-width:30em;margin:18px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px}
+.big{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:#fffaf4;color:#1a1412;font-weight:700;text-decoration:none;box-shadow:0 4px 0 rgba(0,0,0,.2)}
+.big:hover,.big:focus-visible{background:#1a1412;color:#fff}
+.big svg{width:14px;height:14px}
+.hero .count{display:inline-block;background:#1a1412;color:#fff;padding:8px 16px;border-radius:999px;font-weight:600}
+.tape{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 0 rgba(0,0,0,.18))}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Soundtrack of 2026</h1>
+      <p>The songs that carried the Intellitext team through the year, and the stories behind them.</p>
+      <div class="cta"><a class="big" href="https://www.youtube.com/playlist?list=PLZSEa4yWDNow" target="_blank" rel="noopener"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>Play the whole mixtape on YouTube</a><span class="count">22 songs · 4 dedications</span></div>
+    </div>
+    <svg class="tape" viewBox="0 0 600 380" role="img" aria-label="Cassette tape labeled Soundtrack of 2026">
+      <rect x="8" y="8" width="584" height="364" rx="26" fill="#1f1a18"/>
+      <rect x="8" y="8" width="584" height="18" rx="9" fill="#3a322e"/>
+      <rect x="44" y="40" width="512" height="200" rx="14" fill="#fffaf4"/>
+      <rect x="44" y="40" width="512" height="44" rx="14" fill="#ff8fb1"/>
+      <rect x="44" y="70" width="512" height="14" fill="#ff8fb1"/>
+      <text x="300" y="71" text-anchor="middle" font-family="Work Sans, sans-serif" font-weight="700" font-size="26" fill="#1a1412">Soundtrack of 2026</text>
+      <line x1="70" y1="112" x2="530" y2="112" stroke="#e6d6c8" stroke-width="2"/>
+      <line x1="70" y1="214" x2="530" y2="214" stroke="#e6d6c8" stroke-width="2"/>
+      <text x="76" y="232" font-family="Work Sans, sans-serif" font-weight="600" font-size="16" fill="#2346ff">Intellitext team mix</text>
+      <text x="524" y="232" text-anchor="end" font-family="Work Sans, sans-serif" font-weight="700" font-size="16" fill="#1a1412">A</text>
+      <rect x="150" y="124" width="300" height="78" rx="39" fill="#2a2421"/>
+      <rect x="236" y="138" width="128" height="50" rx="6" fill="#4a3f3a"/>
+      <circle cx="189" cy="163" r="30" fill="#8b5a3c"/><circle cx="189" cy="163" r="15" fill="#fffaf4"/>
+      <circle cx="411" cy="163" r="22" fill="#8b5a3c"/><circle cx="411" cy="163" r="15" fill="#fffaf4"/>
+      <g fill="#1f1a18"><rect x="186" y="150" width="6" height="26" rx="2"/><rect x="176" y="160" width="26" height="6" rx="2"/><rect x="408" y="150" width="6" height="26" rx="2"/><rect x="398" y="160" width="26" height="6" rx="2"/></g>
+      <path d="M120 372 L150 284 H450 L480 372 Z" fill="#2c2522"/>
+      <circle cx="210" cy="330" r="12" fill="#15110f"/><circle cx="390" cy="330" r="12" fill="#15110f"/>
+      <circle cx="300" cy="342" r="7" fill="#15110f"/>
+      <g fill="#3a322e"><circle cx="34" cy="34" r="7"/><circle cx="566" cy="34" r="7"/><circle cx="34" cy="346" r="7"/><circle cx="566" cy="346" r="7"/></g>
+    </svg>
+  </div>
+</header>
+
+<style>
+.jcard{background:#1a1412;color:#f6efe8}
+.jcard h2{font-size:clamp(28px,4vw,40px);color:#fff}
+.sides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,56px);margin-top:20px}
+.side h3{font-weight:700;font-size:22px;color:var(--pink);margin:0 0 8px}
+.side ol{list-style:none;margin:0;padding:0}
+.side li a{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:10px;padding:9px 0;border-bottom:1px solid #3a322e;text-decoration:none;align-items:baseline}
+.side li a:hover b,.side li a:focus-visible b{color:var(--pink)}
+.side .n{color:#9d8f86;font-variant-numeric:tabular-nums}
+.side b{font-weight:600}
+.side small{color:#bfb1a6;font-size:14px;text-align:right}
+@media(max-width:700px){.sides{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band jcard" id="tracklist">
+  <div class="wrap">
+    <h2>Tracklist</h2>
+    <div class="sides">
+      <div class="side"><h3>Side A</h3><ol id="sideA"></ol></div>
+      <div class="side"><h3>Side B</h3><ol id="sideB"></ol></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.songs h2{font-size:clamp(30px,4.5vw,46px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px;margin-top:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card .top{display:flex;gap:14px;align-items:flex-start}
+.card .num{flex:none;width:44px;height:44px;border-radius:50%;background:var(--hot);color:#1a1412;display:grid;place-items:center;font-weight:700}
+.card h3{margin:0;font-size:20px;line-height:1.2}
+.card .artist{color:var(--soft);font-size:15px}
+.card .who{font-weight:700;color:var(--blue);font-size:19px}
+.card p{margin:0;flex:1}
+.play{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:15px}
+.play:hover,.play:focus-visible{background:var(--hot);color:#1a1412}
+.play svg{width:14px;height:14px}
+</style>
+<section class="band songs" id="songs">
+  <div class="wrap">
+    <h2>The songs and the stories</h2>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+.ded{background:var(--pink);color:#1a1412}
+.ded h2{font-size:clamp(30px,4.5vw,46px);color:#1a1412}
+.ded .lead{margin:10px 0 0;font-size:18px}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:24px}
+.dcard{background:#fffaf4;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;color:#1a1412}
+.dcard .to{font-weight:700;font-size:22px;color:#c22d0b;line-height:1.2}
+.dcard h3{margin:0;font-size:19px;line-height:1.25}
+.dcard .from{font-size:15px;color:#6b5d55}
+.dcard p{margin:0;flex:1}
+.dcard .play{background:#1a1412;color:#fffaf4}
+.dcard .play:hover,.dcard .play:focus-visible{background:var(--hot);color:#1a1412}
+</style>
+<section class="band ded" id="dedications">
+  <div class="wrap">
+    <h2>Dedications</h2>
+    <p class="lead">A few songs sent out to someone special.</p>
+    <div class="dgrid" id="dgrid"></div>
+  </div>
+</section>
+
+<style>
+.foot{background:#1a1412;color:#f6efe8;text-align:center}
+.foot p{margin:0 auto;max-width:36em;font-size:18px}
+.foot .sig{font-weight:700;color:var(--pink);font-size:22px;margin-top:10px}
+</style>
+<footer class="band foot">
+  <p>Thank you to everyone who shared a song. Wishing you a restful holiday break and a happy new year!</p>
+  <p class="sig">The Intellitext admin team</p>
+</footer>
+
+<script>
+{
+const songs = [
+  ["Kelsey Tribble","I Wanna Be a Cowboy, Baby!","CMAT","This song just fills my soul with joy, and the music video is delightful, too. It reminds me of my childhood fascination with horses, and the fulfillment I've been finding by volunteering with horses at Mountain Meets Farm Rescue and Sanctuary in Bellingham.","https://youtu.be/FcER7I-r8ww"],
+  ["Dylan Brennan","The Moon Cave","Gorillaz","The Mountain was the playlist I played a lot on my far-flung assignments this summer, and it's the best Gorillaz work in over a decade if you ask me. This is one of my favorites from there!","https://www.youtube.com/watch?v=OUh_hwmS0Xo"],
+  ["Laurel Halsey","Baby, Baby","Amy Grant","My boyfriend reintroduced me to this 1991 pop hit a few months ago and it's been stuck in my head ever since! I must have heard it on the radio when I was a kid but had completely forgotten about it. Although I haven't sung it at karaoke yet, I've been practicing in the shower! I just think it's super catchy, cute, and joyful, and I love Grant's playful performance. The music video showcases some fun early '90s fashion, too. (It was clearly a great era for women with curly hair, like the Julias: Louis-Dreyfus and Roberts.)","https://www.youtube.com/watch?v=vMXuuYnoRdI"],
+  ["Maymay!","Ai Thật Lòng Yêu Ai","Saigon Soul Revival","It's been a tough year with a lot of soul searching and reconnecting with my cultural roots. Finding music that blends two very different parts of my inner world has been very grounding, and it's so good!","https://open.spotify.com/track/3bnmNiAUsg93LesWjgi2OM"],
+  ["Courtney Ackerman","Stayin' Alive","Bee Gees","I've loved this song since I was little but it has been my go-to for all my runs/races and any time I need cheering up!","https://www.youtube.com/watch?v=fNFzfwLM72c"],
+  ["Rachel Mark","I Know (Acoustic)","Bayonne","When I feel overwhelmed, listening to this (usually on repeat) helps me calm down and recenter myself. It makes me feel like my brain is being massaged.","https://www.youtube.com/watch?v=6C5haC75NTA"],
+  ["Christy Joy","Big Pimpin'","Jay-Z","This year, my 13-year-old son decided he wanted to get into CDs and cassette tapes, so we've been spending a lot of time going around to find different resale and thrift stores trying to find some from his favorite genre: 90s and 00s hip-hop. His absolute favorite has become Jay-Z, which is a trip because there's just something crazy about your baby boy knowing all the words to one of my favorite songs I used to blast when I first got my driver's license.","https://youtu.be/Cgoqrgc_0cM"],
+  ["Katie Poole","My New Philosophy (from You're a Good Man, Charlie Brown)","Kristin Chenoweth, Stanley Wayne Mathis & Ilana Levine","What an honor it is to help so many students discover their own new philosophies! Plus, this song always makes me giggle (and sometimes our students do too :D ).","https://music.amazon.com/tracks/B00137R1YC/"],
+  ["Randi Castro","Iris","Scary Pockets","I love a good 90s alternative rock bop, but this funky take on it makes my soul swoon!","https://open.spotify.com/track/3lUTmbcBKlbHL65tBIqj5Z"],
+  ["Deidre Mize","The Trick Is to Keep Breathing","Garbage","My favorite Garbage song depends on the day or my mood, but for this emotionally tough year I turned to this one over and over (and over) again.","https://open.spotify.com/track/1JUxngzEkLxKcTIS8tGyEA"],
+  ["Amy Hazel","Work","ATEEZ","This is the song my husband and I sing at each other whenever we are getting ready for work or are about to do something challenging or tedious. It is deeply unserious and kind of a banger so it really lifts the mood.","https://music.youtube.com/watch?v=VGnOpZhsPk4"],
+  ["Hope Wright","Nervous Breakdown","Sara Bareilles","Sara Bareilles, my favorite artist, released an album for the first time in 7 years, AND I got to see her in concert! It's such a delight to have a bop like this when I'm feeling completely overwhelmed by all the crazy in my life.","https://open.spotify.com/track/28lCdaEgpOGvCa3llsA8um"],
+  ["John Trujillo","I'll Play the Blues for You","Albert King","It reminds me that even when life gets difficult there's still beauty.","https://www.youtube.com/watch?v=6SP5JHLqXM8"],
+  ["Bri Halls","Dammit","Alexandra Kay","It's a cover of one of my Blink-182 songs but you could never tell unless you knew! It is also my #1 most played song from last year. It's partly nostalgia and partly that her voice is beautiful and I love to sing along in the car.","https://www.youtube.com/watch?v=whSW4Pm5i7E"],
+  ["Grason Wolfe","Let's Call the Whole Thing Off","Ella Fitzgerald & Louis Armstrong","My daughter and I listened to this song a lot, and we would ask each other how we say certain words. (Van-illa or Van-ella; Oysters or Ersters). Such good fun after a long day.","https://open.spotify.com/track/6NDaYWg85ZnJ3Ae0WkILWh"],
+  ["Judy","Mariana Trench","Bright Eyes","This song was on a playlist from a period in my life that was really hard to look back on, until now. Today, it makes me think of that healing \"blue wave\" in more ways than one.","https://open.spotify.com/track/2QF93yCtTGwHeZyb4ZioNJ"],
+  ["Liz Elliott","Magnetic","Bausa","It has a great beat! I would turn it on when I needed some motivation to do something I didn't really want to do like house cleaning or exercising. It always made the task at hand just a little bit lighter & fun!","https://youtu.be/3K5iKfqaGqI"],
+  ["Jess Hinsberg","The Last Shanty","Derina Harvey Band","On the way to the gym one night, my husband was playing it and my four-year-old starts singing \"get your civvies ready,\" which took me by surprise. Apparently they listen to it together a lot, so now it's a family song and she and I made up a dance! :)","https://music.youtube.com/watch?v=ugpTBrhWDss"],
+  ["Jenny Newbry","Gajumaru","Yaima","It played during a women's retreat over the summer during a moment that had a profound impact on my understanding of who I am and who I'm becoming!","https://youtu.be/2PRvuRlKpm4"],
+  ["Nicole Orr","Irish Eyes","Rose Betts","One of the classes I transcribed for another agency this fall term always started class with a song suggested by one of the students. I instantly fell in love with this one and I use it to get myself pumped up.","https://www.youtube.com/watch?v=EhJD4ekxoxk"],
+  ["Jessica Cameron","Happy","Ian Hooper","It is a feel-good crowd pleaser and is so fun to listen to: \"driving in my car, with the windows down and the music loud, got my ray bans on.\"","https://www.youtube.com/watch?v=Q4uNGAbc1BM"],
+  ["Holly Fox-Schauffner","Thank U","Alanis Morissette","\"Thank U\" always stood the test of time for me. This year in particular, it reminded me to recognize what hardship teaches us without necessarily being grateful that it happened and embrace the full journey, good and bad. It emphasizes self-compassion, surrender, stillness, freedom from expectations, and being present.","https://www.youtube.com/watch?v=OOgpT5rEKIU"]
+];
+
+const dedications = [
+  ["Jess Hinsberg","Madame Randi!","The UNR Alma Mater","","Because any time we do a UNR event this haunts our dreams for weeks. xoxo","https://www.youtube.com/watch?v=oTPx4uMis0k"],
+  ["Holly Fox-Schauffner","The Intellitext team!","Thank You for Being a Friend (Golden Girls theme)","","You folks work tirelessly behind the scenes to ensure our remote work seems effortlessly coordinated while also fostering a sense of connection and support that makes some of our tiring days feel like we have a personal friend cheering us on while we work. Thank you for everything you all do! We're cheering for you all, too!","https://www.youtube.com/watch?v=23GrEhLUF_k"],
+  ["Hope Wright","The entire Intellitext admin team","Simply the Best","Tina Turner","Truly, I don't have words to express how grateful I am to work with you all. I know I can always reach out and I'll get a quick, kind response. I love this job, and I love it more because I found Intellitext. Thank you all!","https://www.youtube.com/watch?v=GC5E8ie2pdM"],
+  ["Christy Joy","Our amazing transcribers","Roll with the Changes","REO Speedwagon","This year threw a lot at you: last-minute schedule changes, shaky audio, classes running over schedule, and new tools to learn (hello, Portal Tokens!). Every single time, you rolled with it and kept the experience amazing for our students. Thank you for being so flexible, so adaptable, and just so freakin' good at what you do!","https://www.youtube.com/watch?v=jeHkaSH0Xw8"]
+];
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const search = (t, a) => "https://www.youtube.com/results?search_query=" + encodeURIComponent((t + " " + a).trim());
+const label = u => /spotify/.test(u) ? "Play on Spotify" : /amazon/.test(u) ? "Play on Amazon Music" : "Play on YouTube";
+const icon = '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>';
+const playBtn = (u, t, a) => {
+  const href = u || search(t, a);
+  const txt = u ? label(u) : "Find on YouTube";
+  return '<a class="play" href="' + esc(href) + '" target="_blank" rel="noopener">' + icon + esc(txt) + '</a>';
+};
+
+document.getElementById("grid").innerHTML = songs.map(([who, t, a, why, u], i) =>
+  '<article class="card" id="t' + (i + 1) + '">' +
+    '<div class="top"><span class="num">' + (i + 1) + '</span><div><h3>' + esc(t) + '</h3><div class="artist">' + esc(a) + '</div></div></div>' +
+    '<div class="who">' + esc(who) + '</div>' +
+    '<p>' + esc(why) + '</p>' +
+    playBtn(u, t, a) +
+  '</article>').join("");
+
+const row = ([who, t, a], i) =>
+  '<li><a href="#t' + (i + 1) + '"><span class="n">' + String(i + 1).padStart(2, "0") + '</span><b>' + esc(t) + '</b><small>' + esc(who) + '</small></a></li>';
+document.getElementById("sideA").innerHTML = songs.slice(0, 11).map((s, i) => row(s, i)).join("");
+document.getElementById("sideB").innerHTML = songs.slice(11).map((s, i) => row(s, i + 11)).join("");
+
+document.getElementById("dgrid").innerHTML = dedications.map(([from, to, t, a, why, u]) =>
+  '<article class="dcard">' +
+    '<div class="to">For ' + esc(to) + '</div>' +
+    '<h3>' + esc(t) + (a ? ' <span style="font-weight:400">by ' + esc(a) + '</span>' : '') + '</h3>' +
+    '<div class="from">From ' + esc(from) + '</div>' +
+    '<p>' + esc(why) + '</p>' +
+    playBtn(u, t, a) +
+  '</article>').join("");
+}
+</script>
+</body>
+</html>
