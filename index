@@ -6,7 +6,7 @@
 <title>Soundtrack of 2026</title>
 <meta name="claude:search" content="A team mixtape page collecting 22 songs and the stories behind them, plus a few song dedications. Styled like a cassette tape with a two-sided tracklist, song cards with play links, and a dedications section. Includes a button to play the full playlist on YouTube. Also known as a team playlist, year-end mixtape, or holiday music roundup.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Amatic+SC:wght@700&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fffaf4,#15110f);--ink:light-dark(#1a1412,#f6efe8);--soft:light-dark(#6b5d55,#bfb1a6);--hot:#f2542d;--blue:light-dark(#2346ff,#8ea0ff);--card:light-dark(#fff,#211b18);--line:light-dark(#ecdfd2,#3a302a);--pink:#ff8fb1}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -48,10 +48,10 @@ a{color:inherit}
       <rect x="44" y="40" width="512" height="200" rx="14" fill="#fffaf4"/>
       <rect x="44" y="40" width="512" height="44" rx="14" fill="#ff8fb1"/>
       <rect x="44" y="70" width="512" height="14" fill="#ff8fb1"/>
-      <text x="300" y="71" text-anchor="middle" font-family="Work Sans, sans-serif" font-weight="700" font-size="26" fill="#1a1412">Soundtrack of 2026</text>
+      <text x="300" y="71" text-anchor="middle" font-family="Amatic SC, Work Sans, sans-serif" font-weight="700" font-size="38" fill="#1a1412">Soundtrack of 2026</text>
       <line x1="70" y1="112" x2="530" y2="112" stroke="#e6d6c8" stroke-width="2"/>
       <line x1="70" y1="214" x2="530" y2="214" stroke="#e6d6c8" stroke-width="2"/>
-      <text x="76" y="232" font-family="Work Sans, sans-serif" font-weight="600" font-size="16" fill="#2346ff">Intellitext team mix</text>
+      <text x="76" y="232" font-family="Amatic SC, Work Sans, sans-serif" font-weight="700" font-size="24" fill="#2346ff">Intellitext team mix</text>
       <text x="524" y="232" text-anchor="end" font-family="Work Sans, sans-serif" font-weight="700" font-size="16" fill="#1a1412">A</text>
       <rect x="150" y="124" width="300" height="78" rx="39" fill="#2a2421"/>
       <rect x="236" y="138" width="128" height="50" rx="6" fill="#4a3f3a"/>
@@ -135,6 +135,7 @@ a{color:inherit}
 .foot{background:#1a1412;color:#f6efe8;text-align:center}
 .foot p{margin:0 auto;max-width:36em;font-size:18px}
 .foot .sig{font-weight:700;color:var(--pink);font-size:22px;margin-top:10px}
+.who,.side h3,.dcard .to,.foot .sig{font-family:"Amatic SC","Work Sans",sans-serif;font-weight:700;font-size:28px;line-height:1.1}
 </style>
 <footer class="band foot">
   <p>Thank you to everyone who shared a song. Wishing you a restful holiday break and a happy new year!</p>
