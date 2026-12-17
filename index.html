@@ -40,7 +40,7 @@ a{color:inherit}
     <div>
       <h1>Soundtrack of 2026</h1>
       <p>The songs that carried the Intellitext team through the year, and the stories behind them.</p>
-      <div class="cta"><a class="big" href="https://www.youtube.com/playlist?list=PLZSEa4yWDNow" target="_blank" rel="noopener"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>Play the whole mixtape on YouTube</a><span class="count">22 songs · 4 dedications</span></div>
+      <div class="cta"><a class="big" href="https://www.youtube.com/playlist?list=PLZSEa4yWDNow" target="_blank" rel="noopener"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>Play the whole mixtape on YouTube</a><span class="count">22 songs · 5 dedications</span></div>
     </div>
     <svg class="tape" viewBox="0 0 600 380" role="img" aria-label="Cassette tape labeled Soundtrack of 2026">
       <rect x="8" y="8" width="584" height="364" rx="26" fill="#1f1a18"/>
@@ -119,7 +119,7 @@ a{color:inherit}
 .dcard .to{font-weight:700;font-size:22px;color:#9e1b32;line-height:1.2}
 .dcard h3{margin:0;font-size:19px;line-height:1.25}
 .dcard .from{font-size:15px;color:#6b5d55}
-.dcard p{margin:0;flex:1}
+.dcard p{margin:0;flex:1;white-space:pre-line}
 .dcard .play{background:#1a1412;color:#fffaf4}
 .dcard .play:hover,.dcard .play:focus-visible{background:var(--hot);color:#fff6e5}
 </style>
@@ -211,7 +211,8 @@ const dedications = [
   ["Jess Hinsberg","Madame Randi!","The UNR Alma Mater","","Because any time we do a UNR event this haunts our dreams for weeks. xoxo","https://www.youtube.com/watch?v=oTPx4uMis0k"],
   ["Holly Fox-Schauffner","The Intellitext team!","Thank You for Being a Friend (Golden Girls theme)","","You folks work tirelessly behind the scenes to ensure our remote work seems effortlessly coordinated while also fostering a sense of connection and support that makes some of our tiring days feel like we have a personal friend cheering us on while we work. Thank you for everything you all do! We're cheering for you all, too!","https://www.youtube.com/watch?v=23GrEhLUF_k"],
   ["Hope Wright","The entire Intellitext admin team","Simply the Best","Tina Turner","Truly, I don't have words to express how grateful I am to work with you all. I know I can always reach out and I'll get a quick, kind response. I love this job, and I love it more because I found Intellitext. Thank you all!","https://www.youtube.com/watch?v=GC5E8ie2pdM"],
-  ["Christy Joy","Our amazing transcribers","Roll with the Changes","REO Speedwagon","This year threw a lot at you: last-minute schedule changes, shaky audio, classes running over schedule, and new tools to learn (hello, Portal Tokens!). Every single time, you rolled with it and kept the experience amazing for our students. Thank you for being so flexible, so adaptable, and just so freakin' good at what you do!","https://www.youtube.com/watch?v=jeHkaSH0Xw8"]
+  ["Christy Joy","Our amazing transcribers","Roll with the Changes","REO Speedwagon","This year threw a lot at you: last-minute schedule changes, shaky audio, classes running over schedule, and new tools to learn (hello, Portal Tokens!). Every single time, you rolled with it and kept the experience amazing for our students. Thank you for being so flexible, so adaptable, and just so freakin' good at what you do!","https://www.youtube.com/watch?v=jeHkaSH0Xw8"],
+  ["Randi","The whole Intellitext team","You Are the Best Thing","Ray LaMontagne","It's hard to believe Intellitext turned 15 this year, and I'm so happy to say it's been one of our smoothest-sailing years yet! That's all thanks to our stellar transcribers, who truly care about what they do and the people they do it for. And can I give another huge shout-out to Christy for her brilliant innovations (hellooooo, Portal magic!) and to Jess for her thoughtfulness, smiles, and lightning-fast firefighting (honorary Fire Chief, effective immediately!)?!\n\nI feel so lucky to work alongside such talented, kind, and genuinely wonderful people. Of all the things we've accomplished over the years, the team we've built is what I'm most proud of.\n\nYou all really are the best thing about Intellitext. <3","https://www.youtube.com/watch?v=pkntWssHboY"]
 ];
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
