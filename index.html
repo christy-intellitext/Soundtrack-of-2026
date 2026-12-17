@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Soundtrack of 2026</title>
-<meta name="claude:search" content="A team mixtape page collecting 22 songs and the stories behind them, plus a few song dedications. Styled like a cassette tape with a two-sided tracklist, song cards with play links, and a dedications section. Includes a button to play the full playlist on YouTube. Also known as a team playlist, year-end mixtape, or holiday music roundup.">
+<meta name="claude:search" content="A team mixtape page collecting 22 songs and the stories behind them, plus a few song dedications. Styled like a cassette tape with a two-sided tracklist, song cards with play links, and a dedications section. Includes a button to play the full playlist on YouTube and a wall where visitors leave sticky-note messages. Also known as a team playlist, year-end mixtape, or holiday music roundup.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Amatic+SC:wght@700&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fffaf4,#15110f);--ink:light-dark(#1a1412,#f6efe8);--soft:light-dark(#6b5d55,#bfb1a6);--hot:#f2542d;--blue:light-dark(#2346ff,#8ea0ff);--card:light-dark(#fff,#211b18);--line:light-dark(#ecdfd2,#3a302a);--pink:#ff8fb1}
+:root{color-scheme:light dark;--bg:light-dark(#fbf5ea,#12100e);--ink:light-dark(#1d1614,#f7efe4);--soft:light-dark(#6e5f55,#bfb1a6);--hot:#9e1b32;--gold:#f4c95d;--pine:#123a2c;--accent:light-dark(#9e1b32,#f4c95d);--card:light-dark(#fff,#1f1a17);--line:light-dark(#eadcc6,#3a302a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:24px}
@@ -23,15 +23,15 @@ a{color:inherit}
 <body>
 
 <style>
-.hero{background:var(--hot);color:#1a1412}
+.hero{background-color:#8c1c2c;background-image:radial-gradient(circle at 6% 14%,#f4c95d 0 4px,transparent 5px),radial-gradient(circle at 14% 78%,#fff6e5 0 3px,transparent 4px),radial-gradient(circle at 22% 32%,#f4c95d 0 3px,transparent 4px),radial-gradient(circle at 31% 90%,#f4c95d 0 5px,transparent 6px),radial-gradient(circle at 40% 10%,#fff6e5 0 3px,transparent 4px),radial-gradient(circle at 47% 62%,#f4c95d 0 3px,transparent 4px),radial-gradient(circle at 55% 22%,#fff6e5 0 4px,transparent 5px),radial-gradient(circle at 63% 85%,#f4c95d 0 3px,transparent 4px),radial-gradient(circle at 71% 8%,#f4c95d 0 5px,transparent 6px),radial-gradient(circle at 79% 48%,#fff6e5 0 3px,transparent 4px),radial-gradient(circle at 86% 92%,#f4c95d 0 4px,transparent 5px),radial-gradient(circle at 93% 18%,#fff6e5 0 3px,transparent 4px),radial-gradient(circle at 97% 66%,#f4c95d 0 3px,transparent 4px),radial-gradient(circle at 3% 52%,#fff6e5 0 3px,transparent 4px),radial-gradient(circle at 35% 50%,#f4c95d 0 2px,transparent 3px),radial-gradient(circle at 67% 40%,#fff6e5 0 2px,transparent 3px);color:#fff6e5}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(40px,6.5vw,76px);color:#1a1412}
+.hero h1{font-size:clamp(40px,6.5vw,76px);color:#fff6e5}
 .hero p{font-size:18px;max-width:30em;margin:18px 0 0}
 .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px}
-.big{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:#fffaf4;color:#1a1412;font-weight:700;text-decoration:none;box-shadow:0 4px 0 rgba(0,0,0,.2)}
-.big:hover,.big:focus-visible{background:#1a1412;color:#fff}
+.big{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--gold);color:#1d1614;font-weight:700;text-decoration:none;box-shadow:0 4px 0 rgba(0,0,0,.2)}
+.big:hover,.big:focus-visible{background:#fff6e5;color:#8c1c2c}
 .big svg{width:14px;height:14px}
-.hero .count{display:inline-block;background:#1a1412;color:#fff;padding:8px 16px;border-radius:999px;font-weight:600}
+.hero .count{display:inline-block;background:rgba(0,0,0,.28);color:#fff6e5;padding:8px 16px;border-radius:999px;font-weight:600}
 .tape{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 0 rgba(0,0,0,.18))}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -46,12 +46,12 @@ a{color:inherit}
       <rect x="8" y="8" width="584" height="364" rx="26" fill="#1f1a18"/>
       <rect x="8" y="8" width="584" height="18" rx="9" fill="#3a322e"/>
       <rect x="44" y="40" width="512" height="200" rx="14" fill="#fffaf4"/>
-      <rect x="44" y="40" width="512" height="44" rx="14" fill="#ff8fb1"/>
-      <rect x="44" y="70" width="512" height="14" fill="#ff8fb1"/>
+      <rect x="44" y="40" width="512" height="44" rx="14" fill="#f4c95d"/>
+      <rect x="44" y="70" width="512" height="14" fill="#f4c95d"/>
       <text x="300" y="71" text-anchor="middle" font-family="Amatic SC, Work Sans, sans-serif" font-weight="700" font-size="38" fill="#1a1412">Soundtrack of 2026</text>
       <line x1="70" y1="112" x2="530" y2="112" stroke="#e6d6c8" stroke-width="2"/>
       <line x1="70" y1="214" x2="530" y2="214" stroke="#e6d6c8" stroke-width="2"/>
-      <text x="76" y="232" font-family="Amatic SC, Work Sans, sans-serif" font-weight="700" font-size="24" fill="#2346ff">Intellitext team mix</text>
+      <text x="76" y="232" font-family="Amatic SC, Work Sans, sans-serif" font-weight="700" font-size="24" fill="#9e1b32">Intellitext team mix</text>
       <text x="524" y="232" text-anchor="end" font-family="Work Sans, sans-serif" font-weight="700" font-size="16" fill="#1a1412">A</text>
       <rect x="150" y="124" width="300" height="78" rx="39" fill="#2a2421"/>
       <rect x="236" y="138" width="128" height="50" rx="6" fill="#4a3f3a"/>
@@ -67,16 +67,16 @@ a{color:inherit}
 </header>
 
 <style>
-.jcard{background:#1a1412;color:#f6efe8}
+.jcard{background:var(--pine);color:#f2ede2}
 .jcard h2{font-size:clamp(28px,4vw,40px);color:#fff}
 .sides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,56px);margin-top:20px}
-.side h3{font-weight:700;font-size:22px;color:var(--pink);margin:0 0 8px}
+.side h3{font-weight:700;font-size:22px;color:var(--gold);margin:0 0 8px}
 .side ol{list-style:none;margin:0;padding:0}
-.side li a{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:10px;padding:9px 0;border-bottom:1px solid #3a322e;text-decoration:none;align-items:baseline}
-.side li a:hover b,.side li a:focus-visible b{color:var(--pink)}
-.side .n{color:#9d8f86;font-variant-numeric:tabular-nums}
+.side li a{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:10px;padding:9px 0;border-bottom:1px solid #2c5646;text-decoration:none;align-items:baseline}
+.side li a:hover b,.side li a:focus-visible b{color:var(--gold)}
+.side .n{color:#8fb3a3;font-variant-numeric:tabular-nums}
 .side b{font-weight:600}
-.side small{color:#bfb1a6;font-size:14px;text-align:right}
+.side small{color:#b9cfc4;font-size:14px;text-align:right}
 @media(max-width:700px){.sides{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band jcard" id="tracklist">
@@ -94,13 +94,13 @@ a{color:inherit}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px;margin-top:24px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px}
 .card .top{display:flex;gap:14px;align-items:flex-start}
-.card .num{flex:none;width:44px;height:44px;border-radius:50%;background:var(--hot);color:#1a1412;display:grid;place-items:center;font-weight:700}
+.card .num{flex:none;width:44px;height:44px;border-radius:50%;background:var(--hot);color:#fff6e5;display:grid;place-items:center;font-weight:700}
 .card h3{margin:0;font-size:20px;line-height:1.2}
 .card .artist{color:var(--soft);font-size:15px}
-.card .who{font-weight:700;color:var(--blue);font-size:19px}
+.card .who{font-weight:700;color:var(--accent);font-size:19px}
 .card p{margin:0;flex:1}
 .play{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:15px}
-.play:hover,.play:focus-visible{background:var(--hot);color:#1a1412}
+.play:hover,.play:focus-visible{background:var(--hot);color:#fff6e5}
 .play svg{width:14px;height:14px}
 </style>
 <section class="band songs" id="songs">
@@ -111,17 +111,17 @@ a{color:inherit}
 </section>
 
 <style>
-.ded{background:var(--pink);color:#1a1412}
+.ded{background:var(--gold);color:#1d1614}
 .ded h2{font-size:clamp(30px,4.5vw,46px);color:#1a1412}
 .ded .lead{margin:10px 0 0;font-size:18px}
 .dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:24px}
 .dcard{background:#fffaf4;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;color:#1a1412}
-.dcard .to{font-weight:700;font-size:22px;color:#c22d0b;line-height:1.2}
+.dcard .to{font-weight:700;font-size:22px;color:#9e1b32;line-height:1.2}
 .dcard h3{margin:0;font-size:19px;line-height:1.25}
 .dcard .from{font-size:15px;color:#6b5d55}
 .dcard p{margin:0;flex:1}
 .dcard .play{background:#1a1412;color:#fffaf4}
-.dcard .play:hover,.dcard .play:focus-visible{background:var(--hot);color:#1a1412}
+.dcard .play:hover,.dcard .play:focus-visible{background:var(--hot);color:#fff6e5}
 </style>
 <section class="band ded" id="dedications">
   <div class="wrap">
@@ -132,9 +132,47 @@ a{color:inherit}
 </section>
 
 <style>
-.foot{background:#1a1412;color:#f6efe8;text-align:center}
+.wall{background:var(--pine);color:#f2ede2}
+.wall h2{font-size:clamp(30px,4.5vw,46px);color:#fff6e5}
+.wall .lead{margin:10px 0 0;font-size:18px;max-width:40em}
+.wform{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;gap:12px;margin-top:22px;align-items:end}
+.wform label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+.wform input,.wform textarea{font:16px/1.4 "Work Sans",system-ui,sans-serif;padding:12px 14px;border-radius:12px;border:2px solid #2c5646;background:#fff6e5;color:#1d1614;min-height:48px}
+.wform textarea{resize:vertical;min-height:48px;height:48px}
+.wform input:focus-visible,.wform textarea:focus-visible{outline:3px solid var(--gold);outline-offset:1px}
+.wform button{min-height:48px;padding:0 24px;border:0;border-radius:999px;background:var(--gold);color:#1d1614;font:700 16px "Work Sans",system-ui,sans-serif;cursor:pointer}
+.wform button:hover,.wform button:focus-visible{background:#fff6e5}
+.wform button:disabled{opacity:.6;cursor:default}
+.hp{position:absolute;left:-9999px}
+#wallStatus{min-height:24px;margin:10px 0 0;color:#d9e7df}
+.notes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:18px;margin-top:20px}
+.note{padding:18px 18px 14px;border-radius:6px;color:#1d1614;box-shadow:0 6px 0 rgba(0,0,0,.18);display:flex;flex-direction:column;gap:8px;transform:rotate(-1.2deg)}
+.note:nth-child(even){transform:rotate(1deg)}
+.note:nth-child(4n+1){background:#fff6e5}.note:nth-child(4n+2){background:#f9dc8c}.note:nth-child(4n+3){background:#f7c4cb}.note:nth-child(4n){background:#c9e4d4}
+.note p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.note .by{font-family:"Amatic SC","Work Sans",sans-serif;font-weight:700;font-size:26px;line-height:1;color:#9e1b32}
+.empty{color:#b9cfc4}
+@media(max-width:760px){.wform{grid-template-columns:minmax(0,1fr)}.wform button{justify-self:start}}
+</style>
+<section class="band wall" id="wall">
+  <div class="wrap">
+    <h2>The Wall</h2>
+    <p class="lead">Leave a note for the team: a shout-out, a favorite song from the list, or your hopes for 2027.</p>
+    <form class="wform" id="wallForm" autocomplete="off">
+      <label>Your name<input id="wallName" maxlength="60" required></label>
+      <label>Your note<textarea id="wallMsg" maxlength="400" required></textarea></label>
+      <input class="hp" id="wallWebsite" tabindex="-1" aria-hidden="true">
+      <button type="submit" id="wallBtn">Post it</button>
+    </form>
+    <p id="wallStatus" role="status"></p>
+    <div class="notes" id="notes"><p class="empty">Loading notes...</p></div>
+  </div>
+</section>
+
+<style>
+.foot{background:#5e1220;color:#fff6e5;text-align:center}
 .foot p{margin:0 auto;max-width:36em;font-size:18px}
-.foot .sig{font-weight:700;color:var(--pink);font-size:22px;margin-top:10px}
+.foot .sig{font-weight:700;color:var(--gold);font-size:22px;margin-top:10px}
 .who,.side h3,.dcard .to,.foot .sig{font-family:"Amatic SC","Work Sans",sans-serif;font-weight:700;font-size:28px;line-height:1.1}
 </style>
 <footer class="band foot">
@@ -207,6 +245,52 @@ document.getElementById("dgrid").innerHTML = dedications.map(([from, to, t, a, w
     '<p>' + esc(why) + '</p>' +
     playBtn(u, t, a) +
   '</article>').join("");
+
+// ===== THE WALL =====
+// Paste your Apps Script web app URL (ends in /exec) between the quotes.
+const WALL_URL = "";
+const notesEl = document.getElementById("notes");
+const statusEl = document.getElementById("wallStatus");
+const form = document.getElementById("wallForm");
+const btn = document.getElementById("wallBtn");
+const noteHTML = n => '<div class="note"><p>' + esc(n.message) + '</p><span class="by">' + esc(n.name) + '</span></div>';
+const render = posts => {
+  notesEl.innerHTML = posts.length ? posts.map(noteHTML).join("") : '<p class="empty">No notes yet. Be the first!</p>';
+};
+if (!WALL_URL) {
+  notesEl.innerHTML = '<p class="empty">The wall opens soon!</p>';
+  btn.disabled = true;
+} else {
+  fetch(WALL_URL)
+    .then(r => r.json())
+    .then(d => render(d.posts || []))
+    .catch(() => { notesEl.innerHTML = '<p class="empty">Couldn\'t load the wall right now. Try refreshing in a minute.</p>'; });
+}
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  if (!WALL_URL) return;
+  const name = document.getElementById("wallName").value.trim();
+  const message = document.getElementById("wallMsg").value.trim();
+  if (!name || !message) return;
+  btn.disabled = true;
+  statusEl.textContent = "Posting...";
+  fetch(WALL_URL, {
+    method: "POST",
+    headers: { "Content-Type": "text/plain;charset=utf-8" },
+    body: JSON.stringify({ name, message, website: document.getElementById("wallWebsite").value })
+  })
+    .then(r => r.json())
+    .then(d => {
+      if (!d.ok) throw new Error(d.error || "failed");
+      const empty = notesEl.querySelector(".empty");
+      if (empty) notesEl.innerHTML = "";
+      notesEl.insertAdjacentHTML("afterbegin", noteHTML({ name, message }));
+      form.reset();
+      statusEl.textContent = "Posted! Thanks for adding to the wall.";
+    })
+    .catch(() => { statusEl.textContent = "Something went wrong. Please try again."; })
+    .finally(() => { btn.disabled = false; });
+});
 }
 </script>
 </body>
